@@ -19,8 +19,9 @@ Each page is a single file and also works offline: download it and open it in a 
 | A | rotate through all scenes |
 | M | music-box carols |
 | C | clock |
+| L | quieter: limit to 30, 20 or 15 pictures a second (remembered) |
 
-Add these to the end of the address if you like: `?name=The+Smiths`, `?text=Happy+Holidays`, `?clock=1`, `?period=300` (seconds per scene), `#fireside` (stay on one scene).
+Add these to the end of the address if you like: `?name=The+Smiths`, `?text=Happy+Holidays`, `?clock=1`, `?fps=30` (cooler and quieter), `?period=300` (seconds per scene), `#fireside` (stay on one scene).
 
 ## Linux helpers
 
