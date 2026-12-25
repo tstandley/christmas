@@ -4,11 +4,28 @@ Everything was lit, rendered and animated for this page. These models were made 
 
 | Model | Made by | Licence | Seen in |
 |---|---|---|---|
+| [Carousel](https://sketchfab.com/3d-models/f513ab96c1a04d32be1d1dcf7092e331) | National Museum in Belgrade | CC BY 4.0 | fair, cocoa |
+| [Christmas Hot Chocolate With Marshmallow Snowman](https://sketchfab.com/3d-models/81604efa22b84f179c9d9331b0df7524) | David Henson | CC BY 4.0 | fair, cocoa |
+| [Dotted White Seal - Free Giveaway](https://sketchfab.com/3d-models/676115a924214e8289b9e03fb9b9a4ab) | Kugatsu Tsukai 3D Models Hub | CC BY 4.0 | party |
+| [Ferris Wheel](https://sketchfab.com/3d-models/8126807d282947d496a7090bcef5dd55) | Glowbox 3D | CC BY 4.0 | fair |
+| [Gingerbread Man](https://sketchfab.com/3d-models/1929e4a4db3d4a619b7aec1bc1268c83) | Capturing Reality | CC BY 4.0 | fair, cocoa |
+| [Gingerbread Man](https://sketchfab.com/3d-models/0d7cdb8a632a4a099fc1584fbc212463) | NestaEric | CC BY 4.0 | cocoa |
+| [High-Per Realistic Europen Robin](https://sketchfab.com/3d-models/49bf02ce59e04bfa858b56502b8a05a1) | SDPM Esare | CC BY 4.0 | cocoa |
+| [Holiday Bear - The Sims Online](https://sketchfab.com/3d-models/685e148a899f4ceeaf03cb36bf891286) | LazyDuchess | CC BY 4.0 | party |
 | [Hot Air Balloon](https://sketchfab.com/3d-models/a0fe31afa2274bd78a13bbbf06f30aaa) | cddtreborn | CC BY 4.0 | express |
+| [Igloo - Download](https://sketchfab.com/3d-models/626ff9d6095b4579b7e741b23fad521c) | Duznot | CC BY 4.0 | party |
+| [Jingle Bell / The Polar Express](https://sketchfab.com/3d-models/9a8643ee5a7840428f0050694f6ec83c) | Vlad | CC BY 4.0 | cocoa |
+| [Little Buck 2.0](https://sketchfab.com/3d-models/339b8902625e4f458882aeb764ecfb0c) | TheCaitasaurus | CC BY 4.0 | fair |
 | [Locomotive](https://sketchfab.com/3d-models/d89f7d5a37ef43119e7b6c37b41c69cb) | yanix | CC BY 4.0 | express |
 | [Luna](https://sketchfab.com/3d-models/167ba16d2cac4ea8964e77adca077fa5) | mitmur | CC BY 4.0 | fireside |
 | [Milk and Cookies for Santa](https://sketchfab.com/3d-models/eefcd7bca08b4620997cc0234bab1c97) | David Henson | CC BY 4.0 | fireside |
+| [New Year marathon Day #4](https://sketchfab.com/3d-models/e535fc255362449b8f69786a8bcdbaad) | Sharp_Art | CC BY 4.0 | fair, cocoa |
+| [New Year's Hat](https://sketchfab.com/3d-models/23ff8448375c49858a24f475e0fcf983) | Raisen9 | CC BY 4.0 | party, fair |
 | [Passenger Car(Rail)](https://sketchfab.com/3d-models/1ec9ef29c1604487a2f498df7e744c88) | Lyskilde | CC BY 4.0 | express |
+| [Penguin](https://sketchfab.com/3d-models/2c079bc491fb4bb4942c0f87927f8d87) | Mateus Schwaab | CC BY 4.0 | party, fair |
+| [Penguin - Done](https://sketchfab.com/3d-models/f9d2ce65f26a4892a4888ffd495a54a9) | cocotopo | CC BY 4.0 | party, fair |
 | [Rocking Horse](https://sketchfab.com/3d-models/07b5ac6cae094e61a1440e02fd7bdecc) | Horton | CC BY 4.0 | fireside |
+| [Santa Claus's Sleigh](https://sketchfab.com/3d-models/00dfee50afad4153880d3a04d9a040aa) | unleasharun | CC BY 4.0 | party, fair |
 | [Sitting Teddy Bear](https://sketchfab.com/3d-models/6d523d60eaf14b4097bcc953db69f8d2) | Mathias | CC BY 4.0 | fireside |
-| [Teddy bears](https://sketchfab.com/3d-models/e84b12b4ac20402aaf4d40f2219cd0e2) | hectopod | CC BY 4.0 | fireside |
+| [Stylized Toy Train](https://sketchfab.com/3d-models/7e6c696592ee4cb3b7fab42325420079) | Sasha.Vladyka | CC BY 4.0 | fair |
+| [Teddy bears](https://sketchfab.com/3d-models/e84b12b4ac20402aaf4d40f2219cd0e2) | hectopod | CC BY 4.0 | fireside, fair |
