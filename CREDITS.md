@@ -15,7 +15,8 @@ Everything was lit, rendered and animated for this page. These models were made 
 | [Hot Air Balloon](https://sketchfab.com/3d-models/a0fe31afa2274bd78a13bbbf06f30aaa) | cddtreborn | CC BY 4.0 | express |
 | [Igloo - Download](https://sketchfab.com/3d-models/626ff9d6095b4579b7e741b23fad521c) | Duznot | CC BY 4.0 | party |
 | [Jingle Bell / The Polar Express](https://sketchfab.com/3d-models/9a8643ee5a7840428f0050694f6ec83c) | Vlad | CC BY 4.0 | cocoa |
-| [Little Buck 2.0](https://sketchfab.com/3d-models/339b8902625e4f458882aeb764ecfb0c) | TheCaitasaurus | CC BY 4.0 | fair |
+| [Little Buck 2.0](https://sketchfab.com/3d-models/339b8902625e4f458882aeb764ecfb0c) | TheCaitasaurus | CC BY 4.0 | village, fair |
+| [Little Reindeer](https://sketchfab.com/3d-models/4989570252764c1cb36c90c208e328bb) | Julia Lemke | CC BY 4.0 | village |
 | [Locomotive](https://sketchfab.com/3d-models/d89f7d5a37ef43119e7b6c37b41c69cb) | yanix | CC BY 4.0 | express |
 | [Luna](https://sketchfab.com/3d-models/167ba16d2cac4ea8964e77adca077fa5) | mitmur | CC BY 4.0 | fireside |
 | [Milk and Cookies for Santa](https://sketchfab.com/3d-models/eefcd7bca08b4620997cc0234bab1c97) | David Henson | CC BY 4.0 | fireside |
@@ -25,7 +26,9 @@ Everything was lit, rendered and animated for this page. These models were made 
 | [Penguin](https://sketchfab.com/3d-models/2c079bc491fb4bb4942c0f87927f8d87) | Mateus Schwaab | CC BY 4.0 | party, fair |
 | [Penguin - Done](https://sketchfab.com/3d-models/f9d2ce65f26a4892a4888ffd495a54a9) | cocotopo | CC BY 4.0 | party, fair |
 | [Rocking Horse](https://sketchfab.com/3d-models/07b5ac6cae094e61a1440e02fd7bdecc) | Horton | CC BY 4.0 | fireside |
-| [Santa Claus's Sleigh](https://sketchfab.com/3d-models/00dfee50afad4153880d3a04d9a040aa) | unleasharun | CC BY 4.0 | party, fair |
+| [Santa Claus's Sleigh](https://sketchfab.com/3d-models/00dfee50afad4153880d3a04d9a040aa) | unleasharun | CC BY 4.0 | village, party, fair |
 | [Sitting Teddy Bear](https://sketchfab.com/3d-models/6d523d60eaf14b4097bcc953db69f8d2) | Mathias | CC BY 4.0 | fireside |
+| [skating](https://sketchfab.com/3d-models/69f4c1e51d9a4e35b17e643461cfd2fe) | kuma0715 | CC BY 4.0 | village |
+| [Snowy Owl](https://sketchfab.com/3d-models/e63aacf6b63a41f6bf9b302aad460835) | Innovation Studio | CC BY 4.0 | village |
 | [Stylized Toy Train](https://sketchfab.com/3d-models/7e6c696592ee4cb3b7fab42325420079) | Sasha.Vladyka | CC BY 4.0 | fair |
 | [Teddy bears](https://sketchfab.com/3d-models/e84b12b4ac20402aaf4d40f2219cd0e2) | hectopod | CC BY 4.0 | fireside, fair |
