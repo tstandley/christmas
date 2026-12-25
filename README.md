@@ -2,7 +2,7 @@
 
 ![The scenes](preview.jpg)
 
-Four living Christmas scenes for a TV or computer monitor: a snowy village under the northern lights; a fireside with a sleeping cat, a toy train and a clock that shows the real time; glass ornaments and a snow globe; and a lit tree in the woods. They change every two minutes.
+Five living Christmas scenes for a TV or computer monitor: a snowy village under the northern lights; a fireside with a sleeping cat, a toy train and a clock that shows the real time; a steam train crossing a mountain viaduct; glass ornaments and a snow globe; and a lit tree in the woods. They change every two minutes.
 
 - **https://tstandley.github.io/christmas/** picks the right version for the device.
 - `christmas.html` is the 4K version for computers, `christmas-tv.html` a lighter 1080p version for TVs and phones.
@@ -13,13 +13,13 @@ Four living Christmas scenes for a TV or computer monitor: a snowy village under
 |---|---|
 | F, Enter or click | full screen |
 | → / ← | next / previous scene |
-| 1 – 4 | stay on one scene |
+| 1 – 5 | stay on one scene |
 | A | rotate through all scenes |
 | M | music-box carols |
 | C | clock |
 | L | quieter: limit to 30, 20 or 15 pictures a second (remembered) |
 
-Add these to the end of the address if you like: `?name=The+Smiths`, `?text=Happy+Holidays`, `?clock=1`, `?fps=30` (cooler and quieter), `?period=300` (seconds per scene), `#fireside` (stay on one scene; `#village`, `#fireside`, `#ornaments`, `#woods`).
+Add these to the end of the address if you like: `?name=The+Smiths`, `?text=Happy+Holidays`, `?clock=1`, `?fps=30` (cooler and quieter), `?period=300` (seconds per scene), `#fireside` (stay on one scene; `#village`, `#fireside`, `#express`, `#ornaments`, `#woods`).
 
 ## Linux helpers
 
