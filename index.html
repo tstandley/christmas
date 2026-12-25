@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Merry Christmas</title>
+<meta name="description" content="A full-screen Christmas screensaver: a snowy village, a fireside, ornaments and a lit tree in the woods.">
+<style>html,body{margin:0;height:100%;background:#03060d;color:#e9c88b;font:18px/1.6 Georgia,serif;text-align:center}p{padding-top:44vh;margin:0}a{color:#ffd48a}</style>
+</head>
+<body>
+<p>Merry Christmas<br><a href="christmas.html">Computers (4K)</a> &nbsp;&middot;&nbsp; <a href="christmas-tv.html">TVs and phones (1080p)</a></p>
+<script>
+// TVs, streaming sticks, phones and tablets get the lighter page; everything else gets the 4K one
+var u=navigator.userAgent,small=/TV|Tizen|Web0S|WebOS|BRAVIA|AFT[A-Z]|CrKey|Roku|VIDAA|NetCast|Android|iPhone|iPad|Mobile/i.test(u);
+location.replace((small?'christmas-tv.html':'christmas.html')+location.search+location.hash);
+</script>
+</body>
+</html>
