@@ -1,13 +1,11 @@
 # Christmas screensaver
 
-![The four scenes](preview.jpg)
+![The scenes](preview.jpg)
 
-Four living Christmas scenes for a TV or computer monitor: a snowy village under the northern lights, a crackling fireside, glass ornaments, and a lit tree in the woods. They change every three minutes.
+Four living Christmas scenes for a TV or computer monitor: a snowy village under the northern lights; a fireside with a sleeping cat, a toy train and a clock that shows the real time; glass ornaments and a snow globe; and a lit tree in the woods. They change every two minutes.
 
-- `christmas.html` is the 4K version for computers.
-- `christmas-tv.html` is a lighter 1080p version for TVs and phones.
-
-Each page is a single file and also works offline: download it and open it in a browser.
+- **https://tstandley.github.io/christmas/** picks the right version for the device.
+- `christmas.html` is the 4K version for computers, `christmas-tv.html` a lighter 1080p version for TVs and phones.
 
 ## Controls
 
@@ -21,13 +19,13 @@ Each page is a single file and also works offline: download it and open it in a 
 | C | clock |
 | L | quieter: limit to 30, 20 or 15 pictures a second (remembered) |
 
-Add these to the end of the address if you like: `?name=The+Smiths`, `?text=Happy+Holidays`, `?clock=1`, `?fps=30` (cooler and quieter), `?period=300` (seconds per scene), `#fireside` (stay on one scene).
+Add these to the end of the address if you like: `?name=The+Smiths`, `?text=Happy+Holidays`, `?clock=1`, `?fps=30` (cooler and quieter), `?period=300` (seconds per scene), `#fireside` (stay on one scene; `#village`, `#fireside`, `#ornaments`, `#woods`).
 
 ## Linux helpers
 
-- `play-on-all-monitors.sh` opens a different scene on every monitor (needs Chrome or Chromium).
+- `play-on-all-monitors.sh` opens a different scene on every monitor.
 - `share-with-tv.sh` shares the pages with other devices on your home network.
 
-## Fonts
+## Credits
 
-Great Vibes and Cormorant Garamond, embedded in the pages, are used under the SIL Open Font License 1.1. See `FONT-LICENSES.txt`.
+3D models by other artists are listed in [CREDITS.md](CREDITS.md). Great Vibes and Cormorant Garamond are used under the SIL Open Font License 1.1, see [FONT-LICENSES.txt](FONT-LICENSES.txt).
